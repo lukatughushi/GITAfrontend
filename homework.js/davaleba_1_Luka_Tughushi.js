@@ -3,8 +3,6 @@
 // let splitName = fullName.split(" ")
 // console.log(splitName[0][0] + "." + splitName[1][0] + ".")
 
-const { Split } = require("lucide-react")
-
 //სხვა მეთოდი
 // let fullName = "Lika Mamaladze"
 // let splitName = fullName.split("")
