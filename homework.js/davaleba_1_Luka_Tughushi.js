@@ -3,7 +3,10 @@
 // let splitName = fullName.split(" ")
 // console.log(splitName[0][0] + "." + splitName[1][0] + ".")
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> 4c4716dd08c7dff72d6b02360142c86160ab44d3
 //სხვა მეთოდი
 // let fullName = "Lika Mamaladze"
 // let splitName = fullName.split("")
