@@ -5,7 +5,7 @@
 // }
 // console.log(emptyBox)
 
-const { Contact } = require("lucide-react")
+
 
 
 
@@ -60,6 +60,9 @@ const { Contact } = require("lucide-react")
 // console.log(allArr)
 
 // 6) წაშალე დუბლირებული ელემენტები let arr = [1,2,3,4,5,6,6,7,7]
+
+
+//ვერსია 1 
 // let arr = [1,2,3,4,5,6,6,7,7]
 // let originArr = []
 // for(let i = 0; i <arr.length; i++){
@@ -68,6 +71,14 @@ const { Contact } = require("lucide-react")
 //         }
 // }
 // console.log(originArr)
+
+
+// ვერსია 2 
+
+// let arr = [1, 1, 1, 1, 1, 2, 3, 3, 50, 50, 105];
+
+// let unique = [...new Set(arr)];
+// console.log(unique);
 
 // 7) გაყავი მასივი ორ ცალკე მასივად (ლუწი და კენტი). მინიშნება: გამოიყენე % 2 === 0  let arr = [1,2,3,4,5,6,7]
 
